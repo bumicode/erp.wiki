@@ -19,8 +19,8 @@ ERP akan mengimplementasikan **Role** secara dinamis, sehingga tidak ada batasan
 ## CRM Concept
 Mengenal alur CRM dari Lead sampai Pembayaran (Sales)
 - ### Lead
-  - Opportunity
-  - Customer
+  - [Opportunity](#opportunity)
+  - [Customer](#customer)
 
 - ### Customer  
   - Opportunity
