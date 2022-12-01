@@ -16,4 +16,25 @@ ERP akan mengimplementasikan **Role** secara dinamis, sehingga tidak ada batasan
 - can Update
 - can Delete   
 
-## Accounting Concept
+## CRM Concept
+Mengenal alur CRM dari Lead sampai Pembayaran (Sales)
+- ### Lead
+  - Opportunity
+  - Customer
+
+- ### Customer  
+  - Opportunity
+  - Quotation
+  - [Sales Order](#sales-order)
+
+- ### Opportunity
+  - Quotation
+     - Sales Order
+
+- ### Quotation
+  - Sales Order
+
+- ### Sales Order
+  - Delivery Note
+    - Sales Invoice
+      - Payment Entry
