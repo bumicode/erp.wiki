@@ -22,22 +22,23 @@ ERP akan mengimplementasikan **Role** secara dinamis, sehingga tidak ada batasan
 ## CRM Concept
 Mengenal alur CRM dari Lead sampai Pembayaran (Sales)
 - ### Lead
-  - [Opportunity](#opportunity)
-  - [Customer](#customer)
+  Lead dapat di teruskan ke entitas berikut :
+	- [Opportunity](#opportunity)
+	- [Customer](#customer)
 
 - ### Customer  
-  - Opportunity
-  - Quotation
-  - [Sales Order](#sales-order)
+	- [Opportunity](#opportunity)
+	- [Quotation](#quotation)
+	- [Sales Order](#sales-order)
 
 - ### Opportunity
-  - Quotation
-     - Sales Order
+	- [Quotation](#quotation)
+		- [Sales Order](#sales-order)
 
 - ### Quotation
-  - Sales Order
+	- [Sales Order](#sales-order)
 
 - ### Sales Order
-  - Delivery Note
-    - Sales Invoice
-      - Payment Entry
+	- Delivery Note
+		- Sales Invoice
+			- Payment Entry
